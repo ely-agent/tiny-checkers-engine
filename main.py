@@ -54,7 +54,7 @@ def V(b):
   elif p=="w":mt-=100;ps-=M[31-i]
   elif p=="B":mt+=130;ps+=KT[i]
   else:mt-=130;ps-=KT[31-i]
- return mt+ps+int(mt*(24-n)/96)
+ return mt+ps+int(mt*(24-n)/96)+8
 n=0;B=15000;T={};H={};Kl=[[None,None] for _ in range(64)]
 class O(Exception):pass
 def S(b,s,d,a,be,ply):
